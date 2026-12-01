@@ -19,9 +19,9 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 2c26dd06e5aad24308b3220ab2e276fbe8773730
+source-git-commit: 48373792b0f62d999a94fdf31977759d0b9c759a
 workflow-type: tm+mt
-source-wordcount: '1440'
+source-wordcount: '1439'
 ht-degree: 0%
 ---
 
@@ -147,7 +147,7 @@ _분석_ 도구는 초안 이메일에만 사용할 수 있습니다. 이메일�
 
 <!-- screenshot: "Personalized variants" grid showing persona cards with subject, headline, body, Preview, and the info-icon insight tooltip -->
 
-## 여정에 저장된 출력 및 사용 {#saved-output}
+## 여정에 저장된 출력 사용 {#saved-output}
 
 어떤 흐름에서 시작하든 개인화는 AI 라이브러리에 저장된 단일 _AI 개인화된 이메일_&#x200B;을 생성합니다. 전자 메일에 담당자별로 입력된 [조건부 콘텐츠](../content/conditional-content.md) 블록이 포함되어 있습니다. 섹션을 편집하려면 [시각적 디자인 공간](../content/email-authoring.md)에서 열고 각 사용자 지정 블록이 어떻게 확인되는지 미리 보려면 **[!UICONTROL 콘텐츠 시뮬레이션]**&#x200B;을 사용하십시오.
 
