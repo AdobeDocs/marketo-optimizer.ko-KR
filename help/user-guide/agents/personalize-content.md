@@ -19,9 +19,9 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: d46d6ad64726b6a4fb07e10c081b08e7336f151a
+source-git-commit: 48373792b0f62d999a94fdf31977759d0b9c759a
 workflow-type: tm+mt
-source-wordcount: '1238'
+source-wordcount: '1439'
 ht-degree: 0%
 ---
 
@@ -85,7 +85,7 @@ _콘텐츠 Personalization_ 스킬은 전자 메일을 사용자 기반의 데�
 
 1. **개인화할 섹션 선택**(예: 제목 줄 또는 본문 섹션) 및 생성된 변형을 검토합니다.
 
-   맞지 않으면 변형을 재생성합니다. 성향 집단의 수는 고정되어 있지 않습니다. 대상 그룹 및 데이터에 따라 다릅니다.
+   적절하지 않은 경우 변형을 재생성합니다. 성향 집단의 수는 고정되어 있지 않습니다. 대상 그룹 및 데이터에 따라 다릅니다.
 
 1. **전자 메일을 저장**&#x200B;합니다.
 
@@ -135,7 +135,7 @@ _분석_ 도구는 초안 이메일에만 사용할 수 있습니다. 이메일�
 
 1. **생성된 변형을 검토합니다.**
 
-   변형은 의료 서비스 대 금융 서비스의 CXO와 같이 업종별로도 다양할 수 있다. [!DNL Coworker]은(는) 제목 줄, 제목, 본문 및 **[!UICONTROL 미리 보기]** 옵션이 있는 **[!UICONTROL 개인화된 변형]** 표, 성향 집단에 대해 하나의 카드를 제공합니다.
+   변형은 또한 의료 서비스 대 금융 서비스의 CXO와 같이 산업별로 다를 수 있다. [!DNL Coworker]은(는) 제목 줄, 제목, 본문 및 **[!UICONTROL 미리 보기]** 옵션이 있는 **[!UICONTROL 개인화된 변형]** 표, 성향 집단에 대해 하나의 카드를 제공합니다.
 
    카드에서 _정보_ 아이콘을 선택하여 해당 변형에 대한 insight(해당 변형의 기반 담당자와 해당 변형에 대해 알려 준 참여 insight)를 확인하고 필요한 경우 변형을 다시 생성합니다.
 
@@ -147,15 +147,39 @@ _분석_ 도구는 초안 이메일에만 사용할 수 있습니다. 이메일�
 
 <!-- screenshot: "Personalized variants" grid showing persona cards with subject, headline, body, Preview, and the info-icon insight tooltip -->
 
-## 여정에 저장된 출력 및 사용 {#saved-output}
+## 여정에 저장된 출력 사용 {#saved-output}
 
 어떤 흐름에서 시작하든 개인화는 AI 라이브러리에 저장된 단일 _AI 개인화된 이메일_&#x200B;을 생성합니다. 전자 메일에 담당자별로 입력된 [조건부 콘텐츠](../content/conditional-content.md) 블록이 포함되어 있습니다. 섹션을 편집하려면 [시각적 디자인 공간](../content/email-authoring.md)에서 열고 각 사용자 지정 블록이 어떻게 확인되는지 미리 보려면 **[!UICONTROL 콘텐츠 시뮬레이션]**&#x200B;을 사용하십시오.
 
-여정에서 전자 메일을 사용하려면 [전자 메일 노드 보내기](../marketing/action-nodes.md)를 추가하고 **[!UICONTROL AI 맞춤형 전자 메일 사용]**&#x200B;을 선택하세요.
+시스템은 프로그램 트리의 이메일과 다르게 AI 개인화된 이메일을 여정에 추가합니다. _전자 메일 보내기_ 여정 내의 AI 라이브러리에서 선택하고 채널 구성을 설정한 다음 노드를 게시하면 게시됩니다.
 
-![조치 취하기 - 전자 메일 보내기 - AI 개인화 전자 메일 사용](../marketing/assets/person-action-node-email-source-personalized.png){width="450"}
+1. 여정 캔버스에서 [_작업 수행_ 노드](../marketing/action-nodes.md#add-an-action-node)을(를) 선택하거나 추가하고 **[!UICONTROL 작업 선택]**&#x200B;을(를) **[!UICONTROL 전자 메일 보내기]**(으)로 설정합니다.
 
-그런 다음 저장된 이메일을 선택합니다. 평소대로 구성 및 비즈니스 규칙을 노드에 적용합니다.
+1. _[!UICONTROL 이메일 소스]_&#x200B;에서 **[!UICONTROL AI 개인 설정 이메일 사용]**&#x200B;을 선택한 다음 **[!UICONTROL 이메일 선택]**&#x200B;을 클릭합니다.
+
+   ![조치 취하기 - 전자 메일 보내기 - AI 개인화 전자 메일 사용](../marketing/assets/person-action-node-email-source-personalized.png){width="450"}
+
+1. _[!UICONTROL AI 생성 전자 메일 선택]_ 대화 상자에서 원하는 전자 메일의 확인란을 선택하고 **[!UICONTROL 선택]**&#x200B;을 클릭합니다.
+
+   대화 상자에 AI 라이브러리에 저장된 이메일이 나열됩니다.
+
+   ![AI가 생성한 전자 메일 대화 상자 선택](../marketing/assets/person-action-node-email-select-ai-generated.png){width="450" zoomable="yes"}
+
+1. 노드 속성에서 **[!UICONTROL 전자 메일 편집]**&#x200B;을 클릭합니다.
+
+   이제 노드에 이메일 이름이 표시되며, 아직 게시되지 않았으므로 빨간 아이콘으로 프로그램 트리의 여정 아래에 이메일이 표시됩니다.
+
+1. **[!UICONTROL 작업]** 탭에서 **[!UICONTROL 전자 메일 채널 구성]**&#x200B;을 선택합니다.
+
+   이 구성은 여정을 게시하기 전에 필요합니다.
+
+   프로그램 트리의 여정 아래에 전자 메일 채널 구성과 게시되지 않은 전자 메일이 있는 ![작업 탭](../marketing/assets/person-action-node-email-ai-channel-configuration.png){width="700" zoomable="yes"}
+
+1. 여정으로 돌아가서 [게시](../marketing/person-journeys.md#publish)합니다.
+
+여정이 게시되면 AI 개인화된 이메일이 함께 게시되며 프로그램 트리의 여정 아래에 있는 해당 아이콘이 빨간색에서 녹색으로 변경됩니다. 아이콘이 즉시 변경되지 않으면 프로그램 트리를 새로 고칩니다.
+
+![여정 게시 후 녹색 전자 메일 아이콘 표시](../marketing/assets/person-action-node-email-ai-published.png){width="350"}
 
 ## 런타임 동작 {#run-time-behavior}
 
