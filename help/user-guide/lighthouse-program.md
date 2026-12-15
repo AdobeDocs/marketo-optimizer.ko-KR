@@ -3,9 +3,9 @@ title: Marketo Optimizer 라이트하우스 프로그램
 description: Adobe Marketo Optimizer Lighthouse 프로그램의 자격, 액세스, 자격 및 약관에 대해 알아봅니다.
 index: false
 hide: true
-source-git-commit: 8ba4f440c4ff84e63763543227ca1842450cc1a7
+source-git-commit: 848af151a9f1069cd314ba16ed920b5c11e91a53
 workflow-type: tm+mt
-source-wordcount: '700'
+source-wordcount: '777'
 ht-degree: 2%
 ---
 # [!DNL Marketo Optimizer] Lighthouse 프로그램
@@ -22,7 +22,7 @@ ht-degree: 2%
 
 프로그램 진행 중 참가자는 다음과 같은 이점을 얻을 수 있습니다.
 
-* 자신의 [!DNL Marketo Engage] 환경에서 [!DNL Adobe Marketo Optimizer]에 대한 액세스 권한.
+* 자신의 [!DNL Marketo Engage] 환경에서 [!DNL Marketo Optimizer]에 대한 액세스 권한.
 * Adobe 팀의 주간 근무 시간.
 * 지침 및 업데이트와 함께 프로그램 커뮤니케이션.
 
@@ -30,12 +30,20 @@ ht-degree: 2%
 
 ### 프로그램 권한 {#program-entitlements}
 
+다음 권한은 Lighthouse 프로그램에만 적용됩니다.
+
 | 항목 | 할당 |
 | --- | --- |
-| AI 크레딧 | 500,000 |
+| [!DNL Marketo Optimizer]의 [!DNL Coworker]에 대한 AI 크레딧 | 500,000 |
 | 자산 만들기 | 카테고리당 최대 25개의 고유 에셋, 이메일 제외(최대 50개) |
 | 기능 | 제품에 포함된 모든 기능 |
 | 프로그램 기간 | 90일 |
+
+>[!IMPORTANT]
+>
+>이 프로그램의 AI 크레딧은 Lighthouse 프로그램 동안 [!DNL Marketo Optimizer] 내의 [!DNL Coworker] 사용량에만 적용됩니다.
+>
+>Lighthouse 프로그램 참여에는 [!DNL CX Enterprise] AI 크레딧 또는 [!DNL CX Enterprise Coworker] 크레딧에 대한 권한이 포함되어 있지 않거나 포함되어 있지 않습니다.
 
 자산 생성 제한은 다음 범주에 적용됩니다.
 
@@ -118,6 +126,10 @@ Adobe은 초대 및 온보딩 지침을 통해 적격 고객에게 직접 연락
 **비용이 듭니까?**
 
 구매가 필요하지 않습니다. 프로그램에 유료 라이센스가 필요한 후에도 계속 액세스할 수 있습니다.
+
+**등대 프로그램에 [!DNL CX Enterprise] AI 크레딧이 포함되어 있습니까?**
+
+아니요. 프로그램에는 Lighthouse 프로그램 중에 사용할 [!DNL Marketo Optimizer]의 [!DNL Coworker]에 대한 AI 크레딧만 포함되어 있습니다. 참여에 [!DNL CX Enterprise] AI 크레딧 또는 [!DNL CX Enterprise Coworker] 크레딧에 대한 권한이 포함되어 있지 않거나 포함되어 있지 않습니다. [프로그램 권한](#program-entitlements)을 참조하세요.
 
 **누구에게 문의해야 합니까?**
 
