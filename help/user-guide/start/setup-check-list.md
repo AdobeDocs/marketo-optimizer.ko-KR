@@ -10,10 +10,10 @@ feature_v2:
     internal-label: Setup
   - id: 64b90904-e4f0-5c1b-a871-8c6a40b204a1
     internal-label: Journeys
-source-git-commit: cf3d8c71c9301ee038cc1b31968d30aba34d1fc7
+source-git-commit: e3a70bbf2dc462ec26b6724be44fe5d90bf6d80d
 workflow-type: tm+mt
-source-wordcount: '265'
-ht-degree: 10%
+source-wordcount: '261'
+ht-degree: 11%
 ---
 # 체크리스트 설정
 
@@ -21,7 +21,7 @@ ht-degree: 10%
 
 ## 사용자 액세스 활성화 {#enable-user-access}
 
-프로비저닝이 완료되고 샌드박스가 바인딩되면 팀 및 사용자에 대한 [!DNL Journey Optimizer B2B Edition] 액세스를 구성하십시오.
+프로비저닝이 완료되고 샌드박스가 바인딩되면 팀 및 사용자에 대한 [!DNL Marketo Optimizer] 액세스를 구성하십시오.
 
 <table>
 <thead>
@@ -37,7 +37,7 @@ ht-degree: 10%
 </tr>
 <tr>
 <td><img src="../assets/do-not-localize/icon-checkbox.svg" width="25" alt="작업에 대한 확인란"/></td>
-<td>Admin Console에서 Journey Optimizer B2B edition 제품 프로필 만들기(1회/초기 설정만 해당)</td>
+<td>Admin Console에서 제품 프로필 만들기(1회/초기 설정만 해당)</td>
 <td><a href="./user-management.md#create-profile">프로필 만들기</a></td>
 </tr>
 <tr>
